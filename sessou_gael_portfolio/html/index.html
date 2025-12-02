@@ -1231,4 +1231,27 @@
 <!-- /SCRIPTS -->
 
 </body>
+
+<style>
+
+	/* Corrige le bug : afficher l’éducation ET l’expérience sur mobile */
+@media (max-width: 768px) {
+    .aali_tm_resume .content_inner > ul {
+        display: block !important;
+    }
+
+    .aali_tm_resume .content_inner > ul > li {
+        width: 100% !important;
+        margin-bottom: 40px;
+        display: block !important;
+    }
+
+    /* Empêche le template de cacher les expériences */
+    .aali_tm_resume .content_inner > ul > li:last-child {
+        display: block !important;
+    }
+}
+
+
+</style>
 </html>
