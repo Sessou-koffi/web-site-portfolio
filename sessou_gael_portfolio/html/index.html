@@ -1027,7 +1027,7 @@
 					<!-- LANGAGES -->
 					<li>
 						<div class="list_inner" style="padding:20px; border-radius:12px; background:#fff; color:#000;">
-							<h3 style="margin-bottom:15px; font-size:22px;">Langages</h3>
+							<h3 style="margin-bottom:15px; font-size:22px;">Langages de Programmations</h3>
 							<div style="display:flex; flex-wrap:wrap; gap:10px;">
 								<!-- <span style="background:#ff4d4d; color:#fff; padding:6px 14px; border-radius:20px;">Java</span> -->
 								<span style="background:#ff751a; color:#fff; padding:6px 14px; border-radius:20px;">JavaScript</span>
@@ -1072,7 +1072,7 @@
 					<!-- BASES DE DONNÉES -->
 					<li>
 						<div class="list_inner" style="padding:20px; border-radius:12px; background:#fff; color:#000;">
-							<h3 style="margin-bottom:15px; font-size:22px;">BD</h3>
+							<h3 style="margin-bottom:15px; font-size:22px;">Bases de Données</h3>
 							<div style="display:flex; flex-wrap:wrap; gap:10px;">
 								<span style="background:#00758f; color:#fff; padding:6px 14px; border-radius:20px;">MySQL</span>
 								<span style="background:#336791; color:#fff; padding:6px 14px; border-radius:20px;">PostgreSQL</span>
@@ -1086,7 +1086,7 @@
 					<!-- OUTILS & ENVIRONNEMENT (désormais aligné) -->
 					<li>
 						<div class="list_inner" style="padding:20px; border-radius:12px; background:#fff; color:#000;">
-							<h3 style="margin-bottom:15px; font-size:22px;">Outils</h3>
+							<h3 style="margin-bottom:15px; font-size:22px;">Outils & Environnements</h3>
 							<div style="display:flex; flex-wrap:wrap; gap:10px;">
 								<span style="background:#24292e; color:#fff; padding:6px 14px; border-radius:20px;">Git</span>
 								<span style="background:#6e5494; color:#fff; padding:6px 14px; border-radius:20px;">GitHub</span>
@@ -1173,46 +1173,78 @@
 	<!-- /CONTACT -->
 	
 	<!-- COPYRIGHT -->
-	<div class="aali_tm_section">
-		<div class="aali_tm_copyright">
-			<div class="container">
-				<div class="copyright_inner">
-					<div class="top">
-						<!-- <div class="logo">
-							<img src="img/logo/logo.png" alt="" />
-						</div> -->
-						<div class="social">
-							<span>Connect</span>
-							<ul>
-								<li><a href="#"><i class="icon-facebook-1"></i></a></li>
-								<li><a href="#"><i class="icon-twitter-1"></i></a></li>
-								<li><a href="#"><i class="icon-instagram-3"></i></a></li>
-							</ul>
-						</div>
-					</div>
-					<div class="bottom">
-						<div class="left">
-							<p>Designed with love by <a class="line_anim" href="https://themeforest.net/user/marketify" target="_blank">Marketify</a> &copy; 2021</p>
-						</div>
-						<div class="right">
-							<ul>
-								<li><a class="line_anim" href="#">Terms &amp; Condition</a></li>
-								<li><a class="line_anim" href="#">Privacy Policy</a></li>
-								<li><a class="line_anim" href="#">Support</a></li>
-							</ul>
-						</div>
-					</div>
-					<!-- <span class="border moving_effect" data-direction="y" data-reverse="yes"></span> -->
-				</div>
-			</div>
-			<span class="square moving_effect" data-direction="x">
-				<a class="totop" href="#">
-					<img class="svg one" src="img/svg/arrow-top.svg" alt="" />
-					<img class="svg two" src="img/svg/arrow-top.svg" alt="" />
-				</a>
-			</span>
-		</div>
-	</div>
+	<!-- FOOTER PERSONNALISÉ -->
+<div class="aali_tm_section">
+    <div class="aali_tm_copyright">
+        <div class="container">
+            <div class="copyright_inner">
+
+                <!-- PARTIE HAUTE : Réseaux -->
+                <div class="top">
+                    <div class="social">
+                        <span>Retrouvez-moi</span>
+                        <ul>
+                            <li>
+                                <a href="https://www.linkedin.com/in/SESSOU-ton-lien" target="_blank">
+                                    <i class="icon-linkedin-1"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://github.com/ton-github" target="_blank">
+                                    <i class="icon-github-1"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://wa.me/229XXXXXXXX" target="_blank">
+                                    <i class="icon-whatsapp-1"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- PARTIE BASSE -->
+                <div class="bottom">
+
+                    <!-- GAUCHE -->
+                    <div class="left">
+                        <p>
+                            © <span id="year"></span> Sessou K. M. Gaël — Tous droits réservés<br>
+                            Développé avec ❤️ au Bénin
+                        </p>
+                    </div>
+
+                    <!-- DROITE -->
+                    <div class="right">
+                        <ul>
+                            <li><a class="line_anim" href="#home">Accueil</a></li>
+                            <li><a class="line_anim" href="#about">À propos</a></li>
+                            <li><a class="line_anim" href="#skills">Compétences</a></li>
+                            <li><a class="line_anim" href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- BOUTON REMONTER -->
+        <span class="square moving_effect" data-direction="x">
+            <a class="totop" href="#">
+                <img class="svg one" src="img/svg/arrow-top.svg" alt="" />
+                <img class="svg two" src="img/svg/arrow-top.svg" alt="" />
+            </a>
+        </span>
+    </div>
+</div>
+
+<!-- SCRIPT POUR L’ANNÉE AUTOMATIQUE -->
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
 	<!-- /COPYRIGHT -->
 	
 	<!-- MAGIC CURSOR -->
