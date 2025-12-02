@@ -30,6 +30,16 @@
 
 </head>
 
+<script>
+    const trigger = document.getElementById("mobile_menu_trigger");
+    const menu = document.querySelector(".aali_tm_mobile_menu");
+
+    trigger.addEventListener("click", () => {
+        menu.classList.toggle("active");
+        trigger.classList.toggle("is-active");
+    });
+</script>
+
 <body> 
 	
 	<!-- PRELOADER -->
@@ -53,62 +63,55 @@
 	<!-- /MODALBOX -->
 	
 	<!-- MOBILE MENU -->
-	<div class="aali_tm_mobile_menu">
-		<div class="mobile_menu_inner">
-			<div class="mobile_in">
-				<!-- <div class="logo">
-					<a href="#"><img src="img/logo/dark.png" alt="" /></a>
-				</div> -->
-				<div class="trigger">
-					<div class="hamburger hamburger--slider">
-						<div class="hamburger-box">
-							<div class="hamburger-inner"></div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="dropdown">
-			<div class="dropdown_inner">
-				<ul class="anchor_nav">
-					<li class="current"><a href="#home">Home</a></li>
-					<li><a href="#about">About</a></li>
-					<li><a href="#service">Service</a></li>
-					<!-- <li><a href="#portfolio">Portfolio</a></li> -->
-					
-					<!-- <li><a href="#testimonial">Testimonial</a></li> -->
-					<li><a href="#blog">Blog</a></li>
-					<li><a href="#contact">Contact</a></li>
-				</ul>
-			</div>
-		</div>
-	</div>
-	<!-- /MOBILE MENU -->
+	<!-- MOBILE MENU -->
+<div class="aali_tm_mobile_menu">
+    <div class="mobile_menu_inner">
+        <div class="mobile_in">
+            <div class="trigger">
+                <div class="hamburger hamburger--slider" id="mobile_menu_trigger">
+                    <div class="hamburger-box">
+                        <div class="hamburger-inner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-	<!-- HEADER -->
-	<div class="aali_tm_header">
-		<div class="container">
-			<div class="inner">
-				<div class="logo">
-					<!-- <a class="light" href="#"><img src="img/logo/logo.png" alt="" /></a> -->
-					<!-- <a class="dark" href="#"><img src="img/logo/dark.png" alt="" /></a> -->
-				</div>
-				<div class="menu">
-					<ul class="anchor_nav">
-						<li class="current"><a href="#home">Home</a></li>
-						<li><a href="#about">About</a></li>
-						<li><a href="#service">Service</a></li>
-						<!-- <li><a href="#portfolio">Portfolio</a></li> -->
-						
-						<!-- <li><a href="#testimonial">Testimonial</a></li> -->
-						<li><a href="#blog">Blog</a></li>
-						<li><a href="#contact">Contact</a></li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- /HEADER -->
+    <!-- MENU DÉROULANT -->
+    <div class="dropdown" id="mobile_menu_dropdown">
+        <div class="dropdown_inner">
+            <ul class="anchor_nav">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- /MOBILE MENU -->
+
+<!-- HEADER -->
+<div class="aali_tm_header">
+    <div class="container">
+        <div class="inner">
+            <div class="logo"></div>
+
+            <div class="menu">
+                <ul class="anchor_nav">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- /HEADER -->
 	
 	<!-- HERO CLEAN VERSION -->
 <div class="aali_tm_section" id="home">
@@ -1303,6 +1306,27 @@
 				grid-template-columns: 1fr !important;
 			}
 		}
+
+		/* Menu mobile caché par défaut */
+		.aali_tm_mobile_menu .dropdown {
+			display: none;
+			background: #111;
+			padding: 20px 0;
+		}
+
+		/* Quand actif → menu visible */
+		.aali_tm_mobile_menu.active .dropdown {
+			display: block;
+		}
+
+		/* Links visibles et lisibles */
+		.aali_tm_mobile_menu .anchor_nav li a {
+			color: #fff !important;
+			font-size: 18px;
+			padding: 12px 25px;
+			display: block;
+		}
+
 
 
 
